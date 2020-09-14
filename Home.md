@@ -24,6 +24,11 @@
 }
 
 To use run in terminal 
-open ~/Library/Developer/Xcode/UserData/CodeSnippets
+
+open _~/Library/Developer/Xcode/UserData/CodeSnippets_
+
 copy files from Snippets folder
+
 reopen Xcode
+
+Start typing "swiftuipreview" in code **after** implementing your ViewController class, **not inside**.
